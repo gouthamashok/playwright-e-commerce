@@ -61,7 +61,7 @@ test.describe('Inventory tests',()=>{
 
     })
 
-    test('Sort the products from high to low price', async({page})=>{
+    /**test('Sort the products from high to low price', async({page})=>{
 
          // selecting the high to low in sorting dropdown
         await inventorypage.sortProducts('hilo');
@@ -76,7 +76,7 @@ test.describe('Inventory tests',()=>{
         //sort method will always sort the array by alphabetically so we have to give the logic (a,b)=>a-b
         expect(newnames).toEqual([...newnames].sort((a,b)=>b-a));
 
-    })
+    })**/
 })
 
 

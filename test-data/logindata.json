@@ -1,0 +1,15 @@
+{
+    "validuser":[
+        {"username":"standard_user", "password":"secret_sauce"},
+        {"username":"problem_user", "password":"secret_sauce"},
+        {"username":"visual_user", "password":"secret_sauce"}
+    ],
+    "invaliduser":[
+        {"username":"invalid_user", "password":"secret_sauce"},
+        {"username":"", "password":"secret_sauce"}
+    ],
+    "singleitem":"Sauce Labs Backpack",
+    "multipleitems":["Sauce Labs Bolt T-Shirt","Sauce Labs Bike Light"]
+        
+
+}
